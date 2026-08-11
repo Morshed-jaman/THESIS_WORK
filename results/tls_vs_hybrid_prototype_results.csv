@@ -1,0 +1,29 @@
+scheme,payload_bytes,connect_ms,encrypt_ms,publish_ms,decrypt_ms,total_latency_ms,overhead_bytes,throughput_msg_s,replay_rejected,tamper_rejected,broker_plaintext_visible,notes
+Plain MQTT,32,4.870150,0.000000,0.277340,0.000000,5.147490,0,163.562255,false,false,true,ok
+TLS-only MQTT,32,,,,,,,,false,false,true,skipped: MQTT TLS connect failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1018)
+My Hybrid Prototype,32,11.898800,0.673120,0.482460,0.875230,13.929610,449,62.374432,true,true,false,ok
+TLS + My Hybrid Prototype,32,,,,,,,,true,true,false,skipped: MQTT TLS connect failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1018)
+Plain MQTT,128,7.066700,0.000000,0.984100,0.000000,8.050800,0,91.911173,false,false,true,ok
+TLS-only MQTT,128,,,,,,,,false,false,true,skipped: MQTT TLS connect failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1018)
+My Hybrid Prototype,128,11.773290,0.889470,0.496940,1.008170,14.167870,481,63.040096,true,true,false,ok
+TLS + My Hybrid Prototype,128,,,,,,,,true,true,false,skipped: MQTT TLS connect failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1018)
+Plain MQTT,512,7.488630,0.000000,0.442320,0.000000,7.930950,0,107.212737,false,false,true,ok
+TLS-only MQTT,512,,,,,,,,false,false,true,skipped: MQTT TLS connect failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1018)
+My Hybrid Prototype,512,10.976860,0.689780,0.395790,0.710990,12.773420,609,70.753082,true,true,false,ok
+TLS + My Hybrid Prototype,512,,,,,,,,true,true,false,skipped: MQTT TLS connect failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1018)
+Plain MQTT,1024,5.331690,0.000000,0.290100,0.000000,5.621790,0,154.211517,false,false,true,ok
+TLS-only MQTT,1024,,,,,,,,false,false,true,skipped: MQTT TLS connect failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1018)
+My Hybrid Prototype,1024,12.325800,0.710390,0.376660,0.726800,14.139650,782,64.878780,true,true,false,ok
+TLS + My Hybrid Prototype,1024,,,,,,,,true,true,false,skipped: MQTT TLS connect failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1018)
+Plain MQTT,2048,4.160910,0.000000,0.297540,0.000000,4.458450,0,186.481577,false,false,true,ok
+TLS-only MQTT,2048,,,,,,,,false,false,true,skipped: MQTT TLS connect failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1018)
+My Hybrid Prototype,2048,10.369540,0.641250,0.334310,0.696830,12.041930,1122,75.761651,true,true,false,ok
+TLS + My Hybrid Prototype,2048,,,,,,,,true,true,false,skipped: MQTT TLS connect failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1018)
+Plain MQTT,4096,0.218660,0.000000,0.243690,0.000000,0.462350,0,949.478263,false,false,true,ok
+TLS-only MQTT,4096,,,,,,,,false,false,true,skipped: MQTT TLS connect failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1018)
+My Hybrid Prototype,4096,9.863560,0.687880,0.326620,0.723750,11.601810,1806,78.694985,true,true,false,ok
+TLS + My Hybrid Prototype,4096,,,,,,,,true,true,false,skipped: MQTT TLS connect failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1018)
+Plain MQTT,8192,1.500990,0.000000,0.225370,0.000000,1.726360,0,424.340151,false,false,true,ok
+TLS-only MQTT,8192,,,,,,,,false,false,true,skipped: MQTT TLS connect failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1018)
+My Hybrid Prototype,8192,11.943470,0.698150,0.321810,0.713040,13.676470,3170,67.533345,true,true,false,ok
+TLS + My Hybrid Prototype,8192,,,,,,,,true,true,false,skipped: MQTT TLS connect failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1018)

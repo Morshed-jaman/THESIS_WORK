@@ -1,0 +1,11 @@
+﻿{
+  "device_id": "esp32_medical_node_01",
+  "patient_id": "patient_demo_01",
+  "sequence_number": 1,
+  "temperature": 30.25,
+  "ir_value": 95000,
+  "red_value": 87000,
+  "current_bpm": 76.23,
+  "stable_avg_bpm": 78,
+  "finger_status": "FINGER_DETECTED"
+}

@@ -1,0 +1,69 @@
+{
+  "default_decision": "deny",
+  "role_defaults": {
+    "device": {
+      "publish": [],
+      "subscribe": []
+    },
+    "doctor": {
+      "publish": [],
+      "subscribe": [
+        "hospital/patient/+/#",
+        "centralhub/test",
+        "thesis/*",
+        "t"
+      ]
+    },
+    "server": {
+      "publish": [
+        "*"
+      ],
+      "subscribe": [
+        "*"
+      ]
+    }
+  },
+  "actors": {
+    "dev1": {
+      "role": "device",
+      "publish": [
+        "centralhub/test",
+        "thesis/*",
+        "medical/devices/*"
+      ]
+    },
+    "devA": {
+      "role": "device",
+      "publish": [
+        "t"
+      ]
+    },
+    "hospital-device-*": {
+      "role": "device",
+      "publish": [
+        "hospital/patient/+/#"
+      ]
+    },
+    "stress-device-*": {
+      "role": "device",
+      "publish": [
+        "stress/medical/*"
+      ]
+    },
+    "doctor-heart": {
+      "role": "doctor",
+      "subscribe": [
+        "hospital/patient/+/#",
+        "centralhub/test",
+        "thesis/*",
+        "t"
+      ]
+    },
+    "central-server": {
+      "role": "server"
+    },
+    "stress-server": {
+      "role": "server"
+    }
+  }
+}

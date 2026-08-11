@@ -1,0 +1,5 @@
+attack_case,result
+valid_message,PASS
+replay_attack,PASS (rejected)
+tamper_ciphertext,PASS (rejected)
+cross_topic_injection,PASS (rejected)

@@ -1,0 +1,5 @@
+device_count,messages_per_device,requested_messages,accepted_messages,broker_mode,broker_available,mean_latency_ms,p95_latency_ms,throughput_msgs_per_s,rejection_count,message_loss_estimate,payload_min_bytes,payload_max_bytes,payload_mean_bytes
+10,5,50,47,offline,0,1.439611,2.645900,689.232431,3,0,64,4096,1051.234
+50,5,250,242,offline,0,1.079593,1.612900,918.282705,8,0,64,4096,1081.388
+100,5,500,489,offline,0,1.156682,1.955700,857.521941,11,0,64,4096,1106.716
+500,5,2500,2453,offline,0,1.112991,1.755200,890.699805,47,0,64,4096,1087.948

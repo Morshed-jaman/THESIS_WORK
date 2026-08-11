@@ -1,0 +1,15 @@
+.venv/
+.pytest_cache/
+.agents/
+__pycache__/
+*.py[cod]
+
+# Generated local TLS material; never publish private keys.
+certs/
+*.key
+
+# Local editor and OS metadata.
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,109 @@
+{
+  "devices": {
+    "hospital-device-001": {
+      "device_token": "cDdhlFD7FYT9OrP_aV9Y0A",
+      "generation": 1,
+      "metadata": {
+        "assigned_patient": "patient001"
+      },
+      "onboarded_at": 1777070022,
+      "real_device_id": "hospital-device-001",
+      "recovered_at": null,
+      "renewed_at": 1777070022,
+      "revoked_at": null,
+      "status": "active"
+    },
+    "hospital-device-002": {
+      "device_token": "QVr0gUWCbZ2-oYaCDzls_g",
+      "generation": 1,
+      "metadata": {
+        "assigned_patient": "patient002"
+      },
+      "onboarded_at": 1777070022,
+      "real_device_id": "hospital-device-002",
+      "recovered_at": null,
+      "renewed_at": 1777070022,
+      "revoked_at": null,
+      "status": "active"
+    },
+    "hospital-device-003": {
+      "device_token": "b0HUL-CatMvSVL3v2pbjig",
+      "generation": 1,
+      "metadata": {
+        "assigned_patient": "patient003"
+      },
+      "onboarded_at": 1777070022,
+      "real_device_id": "hospital-device-003",
+      "recovered_at": null,
+      "renewed_at": 1777070022,
+      "revoked_at": null,
+      "status": "active"
+    },
+    "hospital-device-004": {
+      "device_token": "a-SX-ahIOxDJLjlztlz64A",
+      "generation": 1,
+      "metadata": {
+        "assigned_patient": "patient004"
+      },
+      "onboarded_at": 1777070022,
+      "real_device_id": "hospital-device-004",
+      "recovered_at": null,
+      "renewed_at": 1777070022,
+      "revoked_at": null,
+      "status": "active"
+    },
+    "hospital-device-005": {
+      "device_token": "MENsWWiE3XNXJ71tMdWuSg",
+      "generation": 1,
+      "metadata": {
+        "assigned_patient": "patient005"
+      },
+      "onboarded_at": 1777070022,
+      "real_device_id": "hospital-device-005",
+      "recovered_at": null,
+      "renewed_at": 1777070022,
+      "revoked_at": null,
+      "status": "active"
+    },
+    "hospital-device-006": {
+      "device_token": "rc1d-s3J93-cVE0zR7DjyQ",
+      "generation": 1,
+      "metadata": {
+        "assigned_patient": "patient006"
+      },
+      "onboarded_at": 1777070022,
+      "real_device_id": "hospital-device-006",
+      "recovered_at": null,
+      "renewed_at": 1777070022,
+      "revoked_at": null,
+      "status": "active"
+    },
+    "hospital-device-007": {
+      "device_token": "9wF3QiDuLy52EhNS5zR2HQ",
+      "generation": 1,
+      "metadata": {
+        "assigned_patient": "patient007"
+      },
+      "onboarded_at": 1777070022,
+      "real_device_id": "hospital-device-007",
+      "recovered_at": null,
+      "renewed_at": 1777070022,
+      "revoked_at": null,
+      "status": "active"
+    },
+    "hospital-device-008": {
+      "device_token": "o2ZiXRqzK9JJJMLl93tkOg",
+      "generation": 1,
+      "metadata": {
+        "assigned_patient": "patient008"
+      },
+      "onboarded_at": 1777070022,
+      "real_device_id": "hospital-device-008",
+      "recovered_at": null,
+      "renewed_at": 1777070022,
+      "revoked_at": null,
+      "status": "active"
+    }
+  },
+  "version": 1
+}

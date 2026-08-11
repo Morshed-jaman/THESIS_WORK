@@ -1,0 +1,85 @@
+{
+  "actors": {
+    "central-server": {
+      "role": "server",
+      "subscribe": [
+        "hospital/patient/+/#"
+      ]
+    },
+    "doctor-heart": {
+      "role": "doctor",
+      "subscribe": [
+        "hospital/patient/+/ecg",
+        "hospital/patient/+/vitals",
+        "hospital/patient/+/alerts"
+      ]
+    },
+    "hospital-device-001": {
+      "publish": [
+        "hospital/patient/patient001/#"
+      ],
+      "role": "device"
+    },
+    "hospital-device-002": {
+      "publish": [
+        "hospital/patient/patient002/#"
+      ],
+      "role": "device"
+    },
+    "hospital-device-003": {
+      "publish": [
+        "hospital/patient/patient003/#"
+      ],
+      "role": "device"
+    },
+    "hospital-device-004": {
+      "publish": [
+        "hospital/patient/patient004/#"
+      ],
+      "role": "device"
+    },
+    "hospital-device-005": {
+      "publish": [
+        "hospital/patient/patient005/#"
+      ],
+      "role": "device"
+    },
+    "hospital-device-006": {
+      "publish": [
+        "hospital/patient/patient006/#"
+      ],
+      "role": "device"
+    },
+    "hospital-device-007": {
+      "publish": [
+        "hospital/patient/patient007/#"
+      ],
+      "role": "device"
+    },
+    "hospital-device-008": {
+      "publish": [
+        "hospital/patient/patient008/#"
+      ],
+      "role": "device"
+    }
+  },
+  "default_decision": "deny",
+  "role_defaults": {
+    "device": {
+      "publish": [],
+      "subscribe": []
+    },
+    "doctor": {
+      "publish": [],
+      "subscribe": []
+    },
+    "server": {
+      "publish": [
+        "*"
+      ],
+      "subscribe": [
+        "*"
+      ]
+    }
+  }
+}

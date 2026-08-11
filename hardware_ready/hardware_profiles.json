@@ -1,0 +1,32 @@
+{
+  "payload_sizes": [
+    64,
+    128,
+    256,
+    512,
+    1024,
+    4096
+  ],
+  "scratch_bytes": 768,
+  "profiles": [
+    {
+      "target": "ESP32-class",
+      "cpu_mhz": 240,
+      "ram_kb": 320,
+      "active_current_ma": 80,
+      "voltage_v": 3.3,
+      "host_to_target_time_factor": 1.5,
+      "notes": "Analytic placeholder for ESP32-style evaluation; replace with board measurements later."
+    },
+    {
+      "target": "ARM Cortex-M4-class",
+      "cpu_mhz": 80,
+      "ram_kb": 128,
+      "active_current_ma": 25,
+      "voltage_v": 3.3,
+      "host_to_target_time_factor": 3.0,
+      "notes": "Analytic placeholder for Cortex-M style evaluation; replace with board measurements later."
+    }
+  ]
+}
+
